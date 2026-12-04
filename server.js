@@ -24,7 +24,7 @@ if (!process.env.MONGO_URI) {
 // CORS CONFIG (FIXED)
 // ─────────────────────────────────────────────
 const allowedOrigins = [
-  "https://aviator-predictor-oracle.vercel.app",
+  "https://aviatrixpredictor.vercel.app",
   "http://localhost:3000",
   "http://127.0.0.1:5500"
 ];
